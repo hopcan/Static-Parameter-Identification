@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# IDE & local temp
+.vscode/
+.idea/
+.tmp/
+*.log
+
+# Generated simulation / hardware / identification outputs
+results/
+
+# Large unused Isaac Sim USD assets
+reBot-B601-RS_fixend/urdf/ReBot_Arm_RS_sim/
